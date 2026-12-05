@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0066-plus-one) |
+| [0215-kth-largest-element-in-an-array](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0334-increasing-triplet-subsequence) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0016-3sum-closest) |
+| [0215-kth-largest-element-in-an-array](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/nikky27hub/LeetCodeSolution/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/nikky27hub/LeetCodeSolution/tree/master/1331-rank-transform-of-an-array) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0215-kth-largest-element-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nikky27hub/LeetCodeSolution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/nikky27hub/LeetCodeSolution/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Bit Manipulation
@@ -455,4 +458,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0399-evaluate-division) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/nikky27hub/LeetCodeSolution/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
